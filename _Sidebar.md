@@ -1,0 +1,14 @@
+- Home
+- About the Font
+- Installation
+  - Windows
+  - macOS
+  - Linux
+- License
+- Design Notes
+- Usage Tips
+- Showcase
+- FAQ
+- Contribute
+- Version History
+- Contact / Feedback
