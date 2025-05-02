@@ -1,0 +1,1 @@
+Prompt Phawach &copy; 2025
