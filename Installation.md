@@ -1,0 +1,1 @@
+To Install it on windows just install the ttf as any normal file
