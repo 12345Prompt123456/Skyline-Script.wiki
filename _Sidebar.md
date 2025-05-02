@@ -1,14 +1,2 @@
-- Home
-- About the Font
-- Installation
-  - Windows
-  - macOS
-  - Linux
-- License
-- Design Notes
-- Usage Tips
-- Showcase
-- FAQ
-- Contribute
-- Version History
-- Contact / Feedback
+
+Skyline Script is a clean, stylish, smooth font for you
